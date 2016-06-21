@@ -1,0 +1,1 @@
+Welcome to the ContinueBeamCalc wiki! These codes are for a QT program. The program can solve continue beam curve if loads is added.
